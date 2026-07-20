@@ -12,7 +12,7 @@ Designed as a cinematic single-page experience combining immersive storytelling,
 
 ---
 
-# Overview
+# 📖 Overview
 
 This repository contains the source code of my personal portfolio website.
 
@@ -39,7 +39,7 @@ The architecture emphasizes scalability, maintainability, and modern frontend en
 
 # 🏗 Architecture
 
-```
+```text
 src/
 │
 ├── app/
@@ -62,7 +62,7 @@ The project follows a component-driven architecture where every visual section i
 
 ---
 
-# Core Technologies
+# ⚙ Core Technologies
 
 | Technology | Purpose |
 |------------|----------|
@@ -77,9 +77,9 @@ The project follows a component-driven architecture where every visual section i
 
 ---
 
-# Experience Flow
+# 🚀 Experience Flow
 
-```
+```text
 Loading
       │
       ▼
@@ -105,102 +105,196 @@ Each section has its own rendering strategy and animation lifecycle while remain
 
 ---
 
-# Major Components
-
-## Hero Scrollytelling
-
-The hero section functions as a cinematic introduction.
-
-Features:
-
-- 150-frame image sequence
-- Interactive canvas rendering
-- Mouse-driven parallax
-- Scroll-linked animation
-- GPU-friendly rendering
+# 📦 Component Architecture
 
 ---
 
-## Tech Stack Showcase
+# 🎬 Hero Scrollytelling
 
-A responsive technology showcase highlighting the primary development ecosystem.
+**Component**
 
-Includes:
+```text
+src/app/components/HeroScrollytelling.tsx
+```
 
-- Interactive cards
-- Brand-based color accents
-- Hover animations
-- Responsive grid
+> A cinematic introduction powered by canvas rendering, image sequences, and scroll-driven interactions.
 
----
+<div align="center">
 
-## Interactive Philosophy
+![Hero Section](hero.png)
 
-An experimental typography system where text reacts dynamically to cursor proximity using spring physics.
+</div>
 
-Features:
+### ✨ Technical Workflow
 
-- Magnetic words
-- Spring animation
-- Motion values
-- Real-time interaction
+- Preloads **150 high-resolution frames** into memory.
+- Uses an HTML5 Canvas for smooth rendering.
+- Synchronizes animation with scroll progress.
+- Adds interactive mouse-driven parallax.
+- Optimized rendering pipeline for high FPS.
 
----
+### 🚀 Highlights
 
-## Statistics
-
-Animated counters driven by viewport detection.
-
-Highlights:
-
-- Scroll-triggered animation
-- Spring interpolation
-- Lightweight rendering
+- 🎥 150 Frame Sequence
+- 🖱 Interactive Mouse Parallax
+- 📜 Scroll Driven Animation
+- ⚡ GPU Optimized Canvas
+- 🎨 Cinematic Storytelling
 
 ---
 
-## Selected Works
+# 💻 Tech Stack Showcase
 
-A Bento Grid showcasing featured projects.
+**Component**
 
-Optimized using:
+```text
+src/app/components/TechStackShowcase.tsx
+```
 
-- Next/Image
-- Lazy Loading
-- Responsive Grid
-- Motion Layout
+> A responsive technology showcase highlighting the engineering ecosystem behind every project.
+
+<div align="center">
+
+![Tech Stack Showcase](techstack.png)
+
+</div>
+
+### ✨ Technical Workflow
+
+- Dynamic reusable card system.
+- Custom SVG technology icons.
+- Brand-inspired color palette.
+- Hover animations powered by Framer Motion.
+- Responsive CSS Grid layout.
+
+### 🚀 Highlights
+
+- ⚛ React Ecosystem
+- 🟦 TypeScript
+- 🎨 Animated Cards
+- 🌈 Brand Colors
+- 📱 Responsive Layout
 
 ---
 
-## Contact
+# 🧠 Interactive Philosophy & Statistics
 
-A minimalist contact experience featuring:
+**Components**
 
-- Glassmorphism
-- Animated CTA
-- Responsive form
-- Dynamic footer
+```text
+InteractivePhilosophy.tsx
+StatsSection.tsx
+```
+
+> Interactive typography and animated statistics powered by spring physics.
+
+<div align="center">
+
+![Interactive Philosophy](philosophy.png)
+
+</div>
+
+### ✨ Technical Workflow
+
+- Splits text into individual word tokens.
+- Tracks cursor position in real time.
+- Applies spring-based magnetic movement.
+- Animates statistics when entering viewport.
+- Uses lightweight Framer Motion hooks.
+
+### 🚀 Highlights
+
+- 🧲 Magnetic Typography
+- 🎯 Cursor Tracking
+- 🌊 Spring Physics
+- 📈 Animated Statistics
 
 ---
 
-# Performance
+# 🧩 Selected Works
+
+**Component**
+
+```text
+src/app/components/BentoGrid.tsx
+```
+
+> A modern Bento Grid presenting featured projects with immersive navigation.
+
+<div align="center">
+
+![Bento Grid](bentogrid.png)
+
+</div>
+
+### ✨ Technical Workflow
+
+- Masonry-inspired CSS Grid.
+- Next.js Image Optimization.
+- Lazy loading for screenshots.
+- Animated transitions using AnimatePresence.
+- Responsive navigation layout.
+
+### 🚀 Highlights
+
+- 🖼 Bento Grid
+- 🚀 Lazy Loading
+- ⚡ Image Optimization
+- 🎬 Motion Navigation
+
+---
+
+# 📬 Contact Experience
+
+**Component**
+
+```text
+src/app/components/Contact.tsx
+```
+
+> A minimalist contact interface featuring glassmorphism and responsive interactions.
+
+<div align="center">
+
+![Contact Section](footer.png)
+
+</div>
+
+### ✨ Technical Workflow
+
+- Controlled React form state.
+- Dynamic validation.
+- Animated CTA button.
+- Responsive layout.
+- Dynamic footer generation.
+
+### 🚀 Highlights
+
+- ✨ Glassmorphism
+- 📨 Contact Form
+- 🎨 Animated CTA
+- 📱 Responsive Design
+
+---
+
+# 🚀 Performance
 
 This project prioritizes frontend performance through:
 
-- Image optimization
-- Lazy loading
-- Motion optimization
-- Component isolation
-- Code splitting
-- Tree shaking
-- Static optimization
-- Responsive assets
+- Lazy Loading
+- Image Optimization
+- Motion Optimization
+- Code Splitting
+- Tree Shaking
+- Static Asset Caching
+- Responsive Rendering
+- Component Isolation
 
 ---
 
-# Design Philosophy
+# 🎯 Design Philosophy
 
-The interface follows several core principles:
+The interface follows several core engineering principles:
 
 - Minimalism
 - Motion First
@@ -218,7 +312,7 @@ Every component is designed for reuse.
 
 ---
 
-# Development
+# 💻 Development
 
 ```bash
 npm install
@@ -236,19 +330,20 @@ npm start
 
 ---
 
-# Tech Highlights
+# ⭐ Tech Highlights
 
 - Modern React Patterns
+- Next.js App Router
+- Motion Architecture
+- Modular Component System
 - Server Components
 - Client Components
-- Motion Architecture
 - Responsive Design
-- Modular UI System
-- Production-ready Codebase
+- Production Ready Codebase
 
 ---
 
-# License
+# 📄 License
 
 This project is licensed under the MIT License.
 
@@ -256,6 +351,8 @@ This project is licensed under the MIT License.
 
 <div align="center">
 
-Designed & Developed by **Wijaya Kusuma**
+### Designed & Developed by **Wijaya Kusuma**
+
+Crafting immersive web experiences through modern frontend engineering.
 
 </div>
