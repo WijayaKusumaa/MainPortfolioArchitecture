@@ -20,7 +20,7 @@ The overall page layout is composed in `src/app/page.tsx` and wrapped inside the
 * **Control Component**: `src/app/components/HeroScrollytelling.tsx`
 * **Sub-components**: `src/app/components/NeuralCore.tsx` (pulsing loading SVG)
 
-![Hero Section](./public/docs/hero.png)
+![Hero Section](hero.png)
 
 #### Technical Workflow:
 - **Image Preloading**: A React `useEffect` preloads 150 static JPEG frames (`/sequence/frame-001.jpg` to `frame-150.jpg`) into memory, updating a local state percentage.
@@ -32,7 +32,7 @@ The overall page layout is composed in `src/app/page.tsx` and wrapped inside the
 ### 2. Tech Stack Showcase
 * **Control Component**: `src/app/components/TechStackShowcase.tsx`
 
-![Tech Stack Showcase](./public/docs/techstack.png)
+![Tech Stack Showcase](techstack.png)
 
 #### Technical Workflow:
 - **Card Matrix**: Renders a custom grid representing your core engineering expertise (JavaScript, TypeScript, React, Next.js, WebGL, etc.).
@@ -44,7 +44,7 @@ The overall page layout is composed in `src/app/page.tsx` and wrapped inside the
 ### 3. Interactive Philosophy & Stats
 * **Control Component**: `src/app/components/InteractivePhilosophy.tsx` & `src/app/components/StatsSection.tsx`
 
-![Philosophy and Stats](./public/docs/philosophy.png)
+![Philosophy and Stats](philosophy.png)
 
 #### Technical Workflow:
 - **Magnetic Typography (`InteractivePhilosophy`)**:
@@ -61,7 +61,7 @@ The overall page layout is composed in `src/app/page.tsx` and wrapped inside the
 ### 4. Bento Grid (Selected Works)
 * **Control Component**: `src/app/components/BentoGrid.tsx`
 
-![Bento Grid](./public/docs/bentogrid.png)
+![Bento Grid](bentogrid.png)
 
 #### Technical Workflow:
 - **Grid Layout**: A CSS Grid layout with varying column spans (`col-span-8`, `col-span-4`) creating a masonry-style visual hierarchy.
@@ -73,7 +73,7 @@ The overall page layout is composed in `src/app/page.tsx` and wrapped inside the
 ### 5. Contact Form & Footer
 * **Control Component**: `src/app/components/Contact.tsx`
 
-![Contact Section](./public/docs/footer.png)
+![Contact Section](footer.png)
 
 #### Technical Workflow:
 - **Input State Handling**: Employs standard React state management to control input values, error messages, and submission loading states.
